@@ -7,7 +7,7 @@ This repository provides a pre-built HTML version of the documentation, allowing
 ## Download and Usage
 
 1. Go to the [Releases](../../releases) page.
-2. Download `cryptography-documentation-offline.zip`.
+2. Download `cryptography-docs.zip`.
 3. Extract the ZIP archive.
 4. Open `index.html` in your web browser.
 
